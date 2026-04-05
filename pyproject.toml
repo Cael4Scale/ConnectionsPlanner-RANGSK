@@ -1,0 +1,11 @@
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pyright]
+include = ["connections-planner.py", "connections_planner", "tests"]
+pythonVersion = "3.10"
+typeCheckingMode = "basic"
